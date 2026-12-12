@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ImagimobStudio>
+	<Timeline id="1f60f26b-89d2-459d-a666-9e33ee2c7007">
+		<Tracks>
+			<Track name="yolov5n-legacy-size320-batch16-epoch500_predictions" type="labelxml">
+				<PayloadFile>yolov5n-legacy-size320-batch16-epoch500_predictions.labelxml</PayloadFile>
+			</Track>
+		</Tracks>
+	</Timeline>
+</ImagimobStudio>

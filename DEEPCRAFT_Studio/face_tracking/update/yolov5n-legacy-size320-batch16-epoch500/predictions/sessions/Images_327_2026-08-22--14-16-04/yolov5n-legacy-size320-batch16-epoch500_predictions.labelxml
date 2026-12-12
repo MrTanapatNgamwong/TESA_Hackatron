@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Annotations>
+	<Annotation>
+		<Path>Images_327_2026-08-22--14-16-04.jpg</Path>
+		<Object>
+			<Name>Hand</Name>
+			<Confidence>0.7373</Confidence>
+			<Bndbox>
+				<X>0.3187122821807861</X>
+				<Y>0.5165374755859375</Y>
+				<Width>0.1756603240966797</Width>
+				<Height>0.3004463195800781</Height>
+			</Bndbox>
+		</Object>
+		<Object>
+			<Name>Mouth_Open</Name>
+			<Confidence>0.3063</Confidence>
+			<Bndbox>
+				<X>0.8769057750701904</X>
+				<Y>0.5629074096679687</Y>
+				<Width>0.24618844985961913</Width>
+				<Height>0.5181231180826823</Height>
+			</Bndbox>
+		</Object>
+		<Object>
+			<Name>Mouth_Open</Name>
+			<Confidence>0.2941</Confidence>
+			<Bndbox>
+				<X>0.8602172374725342</X>
+				<Y>0.5391481399536133</Y>
+				<Width>0.27956552505493165</Width>
+				<Height>0.6389066060384114</Height>
+			</Bndbox>
+		</Object>
+	</Annotation>
+</Annotations>

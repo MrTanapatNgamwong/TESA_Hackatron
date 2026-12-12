@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Annotations>
+	<Annotation>
+		<Path>Images_171_2026-08-22--15-26-22.jpg</Path>
+		<Object>
+			<Name>Mouth_Open</Name>
+			<Confidence>0.9482</Confidence>
+			<Bndbox>
+				<X>0.5327605366706848</X>
+				<Y>0.6670027414957682</Y>
+				<Width>0.45706441402435305</Width>
+				<Height>0.6268060048421223</Height>
+			</Bndbox>
+		</Object>
+		<Object>
+			<Name>Mouth_Open</Name>
+			<Confidence>0.4329</Confidence>
+			<Bndbox>
+				<X>0.5389527797698974</X>
+				<Y>0.661665407816569</Y>
+				<Width>0.34664316177368165</Width>
+				<Height>0.578057861328125</Height>
+			</Bndbox>
+		</Object>
+	</Annotation>
+</Annotations>

@@ -1,0 +1,28 @@
+<ImagimobStudio version="2.0.0.0">
+  <Project>
+    <Resources>
+      <Intrinsic>Imaginet.Units.Base</Intrinsic>
+      <Intrinsic>Imaginet.Units.Math</Intrinsic>
+      <Intrinsic>Imaginet.Units.Io</Intrinsic>
+      <Intrinsic>Imaginet.Units.Signal</Intrinsic>
+      <Intrinsic>Imaginet.Units.TensorFlow</Intrinsic>
+      <Intrinsic>Imaginet.Units.TensorFlowLite</Intrinsic>
+      <Intrinsic>Imaginet.Units.KerasModel</Intrinsic>
+      <Intrinsic>ImagimobStudio.Modules.DataTrack.Unit</Intrinsic>
+      <Intrinsic>ImagimobStudio.Modules.LabelTrack.Unit</Intrinsic>
+    </Resources>
+    <CodeGenerationParams>
+      <Unit id="e6fd9610-867a-42a4-b858-4ca4d25425f9">
+        <Input>node_0</Input>
+        <Output>node_2</Output>
+        <Platform>GenericC99</Platform>
+        <OutputFileName>model</OutputFileName>
+        <OutputDirectory>Firmware</OutputDirectory>
+        <CPrefix>IMAI_</CPrefix>
+        <TimestampTracking>false</TimestampTracking>
+        <UseCmsis>true</UseCmsis>
+        <TensorFlowLiteMicroApi>ModusToolbox_ML_Middleware_V3</TensorFlowLiteMicroApi>
+      </Unit>
+    </CodeGenerationParams>
+  </Project>
+</ImagimobStudio>

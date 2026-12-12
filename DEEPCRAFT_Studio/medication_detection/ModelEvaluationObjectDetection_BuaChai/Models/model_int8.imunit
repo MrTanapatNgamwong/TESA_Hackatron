@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<Imaginet version="2.0.0.0">
+	<Compound unit="e6fd9610-867a-42a4-b858-4ca4d25425f9">
+		<Nodes>
+			<UnitNode id="node_3" x="-459.82758692836546" y="433.205863423536" enabled="true" profiling="false" name="Local Camera Video" unit="ImagimobStudio.Modules.LiveVideoTrack" />
+			<UnitNode id="node_5" x="413.6498073107168" y="232.10500000000002" enabled="true" profiling="false" name="model_int8 TFLite Model" unit="Imaginet.Units.TensorFlowLite.TfLiteModel">
+				<Int32Argument param="model_arena_size">10000</Int32Argument>
+				<StringArgument param="file_path">model_int8.tflite</StringArgument>
+			</UnitNode>
+			<UnitNode id="node_7" x="-150.66383909957267" y="241.89664626151972" enabled="true" profiling="false" unit="Imaginet.Units.Math.Cast">
+				<StringArgument param="output_type">int8</StringArgument>
+			</UnitNode>
+			<UnitNode id="node_2" x="2314.2409465621977" y="469.11828938206804" enabled="true" profiling="false" unit="ImagimobStudio.Modules.BoundingBoxTrack" />
+			<UnitNode id="node_8" x="708.117824114523" y="457" enabled="true" profiling="false" unit="Imaginet.Units.Math.Dequantize">
+				<StringArgument param="output_type">int8</StringArgument>
+			</UnitNode>
+			<UnitNode id="node_0" x="-1455.2342442191148" y="292.8895132036996" enabled="true" profiling="false" unit="Imaginet.Units.Io.Camera">
+				<StringArgument param="output_type">uint8</StringArgument>
+				<StringArgument param="resolution">640 480 30</StringArgument>
+			</UnitNode>
+			<UnitNode id="node_4" x="1063.1613096954047" y="457.3342699267019" enabled="true" profiling="false" unit="Imaginet.Units.Signal.DetectionFilter" />
+			<UnitNode id="node_6" x="-934.9430981919982" y="295.91642388212085" enabled="true" profiling="false" unit="Imaginet.Units.Math.Resizing">
+				<Int32Argument param="target_width">320</Int32Argument>
+				<Int32Argument param="interpolation_mode">2</Int32Argument>
+				<Int32Argument param="target_height">320</Int32Argument>
+			</UnitNode>
+			<UnitNode id="node_9" x="1468.339872561718" y="459.4707958132817" enabled="true" profiling="false" name="Int8 to Float32" unit="Imaginet.Units.Math.Cast">
+				<StringArgument param="output_type">float32</StringArgument>
+				<StringArgument param="float_mode">range_0_1</StringArgument>
+			</UnitNode>
+			<CodeGenEntryNode id="node_10" x="-486.26883753950256" y="256.6604473925793" enabled="true" profiling="false" name="Code Gen Entry">
+				<Argument name="datain" type="UInt8" shape="[320,320,3]" frequency="30" scale="1" offset="0" shift="0" description="Input features" />
+			</CodeGenEntryNode>
+			<CodeGenExitNode id="node_11" x="1990.103293797582" y="496.4686119142507" enabled="true" profiling="false" name="Code Gen Exit">
+				<Argument name="dataout" description="Output features" />
+			</CodeGenExitNode>
+		</Nodes>
+		<Connections>
+			<Connection>
+				<Source node="node_6" param="output" />
+				<Target node="node_3" param="data" />
+			</Connection>
+			<Connection>
+				<Source node="node_0" param="data" />
+				<Target node="node_6" param="input" />
+			</Connection>
+			<Connection>
+				<Source node="node_6" param="output" />
+				<Target node="node_10" param="input" />
+			</Connection>
+			<Connection>
+				<Source node="node_10" param="value" />
+				<Target node="node_7" param="input" />
+			</Connection>
+			<Connection>
+				<Source node="node_7" param="output" />
+				<Target node="node_5" param="input" />
+			</Connection>
+			<Connection>
+				<Source node="node_5" param="output" />
+				<Target node="node_8" param="input" />
+			</Connection>
+			<Connection>
+				<Source node="node_8" param="output" />
+				<Target node="node_4" param="input" />
+			</Connection>
+			<Connection>
+				<Source node="node_4" param="output" />
+				<Target node="node_9" param="input" />
+			</Connection>
+			<Connection>
+				<Source node="node_9" param="output" />
+				<Target node="node_11" param="value" />
+			</Connection>
+			<Connection>
+				<Source node="node_11" param="output" />
+				<Target node="node_2" param="data" />
+			</Connection>
+		</Connections>
+	</Compound>
+</Imaginet>

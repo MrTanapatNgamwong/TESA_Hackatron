@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<ImagimobStudio version="2.0.0.0">
+  <Project id="c9d13076-9f49-40f6-b1f5-d2ed0defc553">
+    <Resources />
+    <Options>
+      <UseCMSIS>false</UseCMSIS>
+    </Options>
+    <CodeGenerationParams>
+      <Unit id="a4d88107-a16d-4d29-9b2a-8624db85ff3f">
+        <Input>node_10</Input>
+        <Output>node_5</Output>
+        <Platform>InfineonPsocEdgeM55U55</Platform>
+        <OutputFileName>yolov5n-legacy-size320-batch16-epoch500_int8</OutputFileName>
+        <OutputDirectory>CodeGen</OutputDirectory>
+        <CPrefix>IMAI_</CPrefix>
+        <TimestampTracking>false</TimestampTracking>
+        <UseCmsis>true</UseCmsis>
+        <TensorFlowLiteMicroApi>ModusToolbox_ML_Middleware_V3</TensorFlowLiteMicroApi>
+        <PreferNonCallbackApi>true</PreferNonCallbackApi>
+        <MlCoreToolsOptions>
+          <RecursionLimit>1000</RecursionLimit>
+          <MaxBlockDependency>3</MaxBlockDependency>
+          <Sparsity>false</Sparsity>
+          <EthosUMemoryMode>SharedSram</EthosUMemoryMode>
+          <EthosUOptimize>Performance</EthosUOptimize>
+          <EthosUSystemConfig>Pse8xSOCMEM300MHz</EthosUSystemConfig>
+          <EthosUTensorAllocator>HillClimb</EthosUTensorAllocator>
+          <ArenaSizeStrategy>Max</ArenaSizeStrategy>
+          <ArenaCacheSize>2936012</ArenaCacheSize>
+          <ForcePythonBackend>false</ForcePythonBackend>
+        </MlCoreToolsOptions>
+      </Unit>
+    </CodeGenerationParams>
+  </Project>
+</ImagimobStudio>

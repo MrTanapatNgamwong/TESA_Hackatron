@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Annotations>
+	<Annotation>
+		<Path>Images_521_2026-08-23--00-10-53.jpg</Path>
+		<Object>
+			<Name>Human</Name>
+			<Confidence>0.7691</Confidence>
+			<Bndbox>
+				<X>0.5226319789886474</X>
+				<Y>0.13897919257481892</Y>
+				<Width>0.14765100479125975</Width>
+				<Height>0.23185288906097412</Height>
+			</Bndbox>
+		</Object>
+		<Object>
+			<Name>Human</Name>
+			<Confidence>0.4799</Confidence>
+			<Bndbox>
+				<X>0.5728894233703613</X>
+				<Y>0.5349541346232096</Y>
+				<Width>0.441301155090332</Width>
+				<Height>0.6481304168701172</Height>
+			</Bndbox>
+		</Object>
+		<Object>
+			<Name>Human</Name>
+			<Confidence>0.4683</Confidence>
+			<Bndbox>
+				<X>0.5582465171813965</X>
+				<Y>0.5822398503621419</Y>
+				<Width>0.4004507064819336</Width>
+				<Height>0.47587916056315105</Height>
+			</Bndbox>
+		</Object>
+	</Annotation>
+</Annotations>

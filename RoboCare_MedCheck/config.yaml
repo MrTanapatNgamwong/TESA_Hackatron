@@ -1,0 +1,59 @@
+# RoboCare MedCheck - central configuration
+project_name: RoboCare_MedCheck
+
+# ---- signal ----
+fps: 20                 # resample rate of the landmark time-series (Hz)
+window_seconds: 3.0     # classifier window
+window_stride: 0.25     # seconds between consecutive windows
+
+# ---- classes ----
+classes:
+  - idle
+  - other_motion
+  - hand_to_mouth
+  - take_pill
+
+# ---- kaggle sources ----
+kaggle:
+  datasets:
+    # videos, 51 action classes; we use drink / eat / smoke / wave / ...
+    - slug: easonlll/hmdb51
+      kind: video
+    # 15-class action images incl. drinking / eating -> static frames only
+    - slug: meetnagadia/human-action-recognition-har-dataset
+      kind: image
+    # YOLO-format pill images, for the optional pill-in-hand detector
+    - slug: alexanderyyy/pills-detection-dataset
+      kind: image
+
+# HMDB51 folder name -> our class label
+hmdb_label_map:
+  drink: hand_to_mouth
+  eat: hand_to_mouth
+  smoke: other_motion
+  brush_hair: other_motion
+  wave: other_motion
+  clap: other_motion
+  talk: idle
+  sit: idle
+  stand: idle
+  smile: idle
+
+# HAR image folder name -> our class label (static frames)
+har_label_map:
+  drinking: hand_to_mouth
+  eating: hand_to_mouth
+  calling: other_motion
+  texting: other_motion
+  using_laptop: idle
+  sitting: idle
+  laughing: idle
+  clapping: other_motion
+
+# ---- verification state machine ----
+verify:
+  approach_max_dist: 0.55     # hand-mouth distance (shoulder widths) counted as "at mouth"
+  min_at_mouth_frames: 6      # ~0.3 s at 20 Hz
+  mouth_open_thresh: 0.06     # lip aperture / face width
+  swallow_window_seconds: 6.0 # time after hand-to-mouth in which we look for a swallow
+  confirm_prob: 0.70          # model probability needed for take_pill

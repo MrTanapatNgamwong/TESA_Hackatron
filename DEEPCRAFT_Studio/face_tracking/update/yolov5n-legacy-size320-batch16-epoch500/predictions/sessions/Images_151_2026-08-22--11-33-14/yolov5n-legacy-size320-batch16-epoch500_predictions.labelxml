@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Annotations>
+	<Annotation>
+		<Path>Images_151_2026-08-22--11-33-14.jpg</Path>
+		<Object>
+			<Name>Pill</Name>
+			<Confidence>0.5926</Confidence>
+			<Bndbox>
+				<X>0.852749252319336</X>
+				<Y>0.28934106826782224</Y>
+				<Width>0.07713031768798828</Width>
+				<Height>0.10798072814941406</Height>
+			</Bndbox>
+		</Object>
+		<Object>
+			<Name>Mouth_Open</Name>
+			<Confidence>0.3843</Confidence>
+			<Bndbox>
+				<X>0.6140547752380371</X>
+				<Y>0.7619574228922527</Y>
+				<Width>0.3365653991699219</Width>
+				<Height>0.46155115763346355</Height>
+			</Bndbox>
+		</Object>
+	</Annotation>
+</Annotations>

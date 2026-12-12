@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Annotations>
+	<Annotation>
+		<Path>Images_305_2026-08-22--11-34-04.jpg</Path>
+		<Object>
+			<Name>Pill</Name>
+			<Confidence>0.7414</Confidence>
+			<Bndbox>
+				<X>0.4318972110748291</X>
+				<Y>0.3652114550272624</Y>
+				<Width>0.06187763214111328</Width>
+				<Height>0.07317886352539063</Height>
+			</Bndbox>
+		</Object>
+		<Object>
+			<Name>Hand</Name>
+			<Confidence>0.6322</Confidence>
+			<Bndbox>
+				<X>0.681338119506836</X>
+				<Y>0.66632080078125</Y>
+				<Width>0.24178733825683593</Width>
+				<Height>0.35373649597167967</Height>
+			</Bndbox>
+		</Object>
+	</Annotation>
+</Annotations>

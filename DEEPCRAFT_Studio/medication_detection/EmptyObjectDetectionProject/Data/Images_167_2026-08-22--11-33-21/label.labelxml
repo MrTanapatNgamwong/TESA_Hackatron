@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Annotations>
+  <Annotation>
+    <Object>
+      <Name>Pill</Name>
+      <Bndbox>
+        <X>0.1317241379310345</X>
+        <Y>0.6032950191570882</Y>
+        <Width>0.09793103448275861</Width>
+        <Height>0.13057471264367826</Height>
+      </Bndbox>
+    </Object>
+  </Annotation>
+</Annotations>

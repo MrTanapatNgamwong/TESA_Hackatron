@@ -1,0 +1,800 @@
+{
+  "task": "detect",
+  "num_classes": 1,
+  "contributions": {
+    "Human_pred_vs_Human_true": {
+      "predicted_class": 0,
+      "true_class": 0,
+      "predicted_class_name": "Human",
+      "true_class_name": "Human",
+      "count": 61,
+      "images": [
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_108_2026-08-22--18-27-43/Images_108_2026-08-22--18-27-43.jpg",
+          "session_id": "4034e799-6191-4908-8b77-0709a4483889",
+          "session_name": "Images_108_2026-08-22--18-27-43",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_7_2026-08-22--18-26-53/Images_7_2026-08-22--18-26-53.jpg",
+          "session_id": "8f3c6aa7-e686-4e70-a297-24492d153473",
+          "session_name": "Images_7_2026-08-22--18-26-53",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_52_2026-08-22--18-27-09/Images_52_2026-08-22--18-27-09.jpg",
+          "session_id": "db431a66-61cc-44b6-bf38-a9fb07fd95f7",
+          "session_name": "Images_52_2026-08-22--18-27-09",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_4_2026-08-22--18-26-52/Images_4_2026-08-22--18-26-52.jpg",
+          "session_id": "64a3c2ee-96f9-4aa4-b837-b3c5b0a06761",
+          "session_name": "Images_4_2026-08-22--18-26-52",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_44_2026-08-22--18-27-07/Images_44_2026-08-22--18-27-07.jpg",
+          "session_id": "ff791b62-eac9-44cb-a481-e602c868229b",
+          "session_name": "Images_44_2026-08-22--18-27-07",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_92_2026-08-22--18-27-22/Images_92_2026-08-22--18-27-22.jpg",
+          "session_id": "d7fbe61e-3ebd-4721-8c1d-a7c0edb2bd2d",
+          "session_name": "Images_92_2026-08-22--18-27-22",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_35_2026-08-22--18-27-02/Images_35_2026-08-22--18-27-02.jpg",
+          "session_id": "cddb091e-05c9-49eb-af0d-7d6d92ace4d4",
+          "session_name": "Images_35_2026-08-22--18-27-02",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_29_2026-08-22--18-26-59/Images_29_2026-08-22--18-26-59.jpg",
+          "session_id": "71a9451f-cd50-4c56-a38b-d168a38a5543",
+          "session_name": "Images_29_2026-08-22--18-26-59",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_296_2026-08-22--18-28-52/Images_296_2026-08-22--18-28-52.jpg",
+          "session_id": "73cff01b-3a65-4d9b-832e-6395f602724f",
+          "session_name": "Images_296_2026-08-22--18-28-52",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_270_2026-08-22--18-28-44/Images_270_2026-08-22--18-28-44.jpg",
+          "session_id": "81e20a9b-329c-4ef6-aac9-896db7e3146a",
+          "session_name": "Images_270_2026-08-22--18-28-44",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_241_2026-08-22--18-28-34/Images_241_2026-08-22--18-28-34.jpg",
+          "session_id": "09ef78d1-0993-43b9-b137-bfbaab5a1727",
+          "session_name": "Images_241_2026-08-22--18-28-34",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_237_2026-08-22--18-28-33/Images_237_2026-08-22--18-28-33.jpg",
+          "session_id": "427496d5-251f-497d-93b1-fbd680b94653",
+          "session_name": "Images_237_2026-08-22--18-28-33",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_228_2026-08-22--18-28-31/Images_228_2026-08-22--18-28-31.jpg",
+          "session_id": "89cc5374-1b57-4d99-b9ed-4ae91096b979",
+          "session_name": "Images_228_2026-08-22--18-28-31",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_21_2026-08-22--18-26-58/Images_21_2026-08-22--18-26-58.jpg",
+          "session_id": "acf80d8e-c95e-4bfa-9261-cd8339d4f74e",
+          "session_name": "Images_21_2026-08-22--18-26-58",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_99_2026-08-22--18-27-25/Images_99_2026-08-22--18-27-25.jpg",
+          "session_id": "d3675f87-8282-410f-9e79-f816ab778507",
+          "session_name": "Images_99_2026-08-22--18-27-25",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_207_2026-08-22--18-28-25/Images_207_2026-08-22--18-28-25.jpg",
+          "session_id": "082edb71-5a62-447d-b24f-60457785cc34",
+          "session_name": "Images_207_2026-08-22--18-28-25",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_117_2026-08-22--18-27-46/Images_117_2026-08-22--18-27-46.jpg",
+          "session_id": "248c53c6-2402-441c-ae4e-bccbe5fda1ef",
+          "session_name": "Images_117_2026-08-22--18-27-46",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_119_2026-08-22--18-27-46/Images_119_2026-08-22--18-27-46.jpg",
+          "session_id": "2997860e-7226-45ff-a7de-aa92272ee640",
+          "session_name": "Images_119_2026-08-22--18-27-46",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_151_2026-08-22--18-27-57/Images_151_2026-08-22--18-27-57.jpg",
+          "session_id": "591e3790-1cd8-40fe-8b68-6c49a692123c",
+          "session_name": "Images_151_2026-08-22--18-27-57",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_219_2026-08-22--18-28-28/Images_219_2026-08-22--18-28-28.jpg",
+          "session_id": "2d91993e-9f1f-43e4-bf02-d522af3eeb05",
+          "session_name": "Images_219_2026-08-22--18-28-28",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_156_2026-08-22--18-27-59/Images_156_2026-08-22--18-27-59.jpg",
+          "session_id": "4be78b03-d0e6-4d27-a9ff-9fddc8fd1156",
+          "session_name": "Images_156_2026-08-22--18-27-59",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_164_2026-08-22--18-28-01/Images_164_2026-08-22--18-28-01.jpg",
+          "session_id": "a2f89eae-6f1c-4ba6-a5a8-be97b53ae34a",
+          "session_name": "Images_164_2026-08-22--18-28-01",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_153_2026-08-22--18-27-58/Images_153_2026-08-22--18-27-58.jpg",
+          "session_id": "422f4dd3-69e9-4fb8-ba3a-53613e840620",
+          "session_name": "Images_153_2026-08-22--18-27-58",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_182_2026-08-22--18-28-07/Images_182_2026-08-22--18-28-07.jpg",
+          "session_id": "c5f6e8d3-0b1d-42e5-83a5-bf39fbbb0a0d",
+          "session_name": "Images_182_2026-08-22--18-28-07",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_205_2026-08-22--18-28-24/Images_205_2026-08-22--18-28-24.jpg",
+          "session_id": "d9ff9903-324f-46ea-89c6-160d49b6f4c2",
+          "session_name": "Images_205_2026-08-22--18-28-24",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_184_2026-08-22--18-28-07/Images_184_2026-08-22--18-28-07.jpg",
+          "session_id": "4a527a28-a258-4a2e-a638-0a74a2b4be7c",
+          "session_name": "Images_184_2026-08-22--18-28-07",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_180_2026-08-22--18-28-06/Images_180_2026-08-22--18-28-06.jpg",
+          "session_id": "fa4688e7-994e-45bb-a000-7fc0b727a311",
+          "session_name": "Images_180_2026-08-22--18-28-06",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_171_2026-08-22--18-28-03/Images_171_2026-08-22--18-28-03.jpg",
+          "session_id": "89c6b559-0cd8-46b7-a4c4-b581f21d35c7",
+          "session_name": "Images_171_2026-08-22--18-28-03",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_525_2026-08-23--00-10-59/Images_525_2026-08-23--00-10-59.jpg",
+          "session_id": "9aa95dd7-0c78-4831-8462-d236b9840e37",
+          "session_name": "Images_525_2026-08-23--00-10-59",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_539_2026-08-23--00-11-20/Images_539_2026-08-23--00-11-20.jpg",
+          "session_id": "eb701fbc-c54a-478c-8922-ade8390af5bd",
+          "session_name": "Images_539_2026-08-23--00-11-20",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_546_2026-08-23--00-11-32/Images_546_2026-08-23--00-11-32.jpg",
+          "session_id": "10b623e5-4ddf-4e98-99ef-10c6bf23b2d8",
+          "session_name": "Images_546_2026-08-23--00-11-32",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_554_2026-08-23--00-12-10/Images_554_2026-08-23--00-12-10.jpg",
+          "session_id": "652a02c2-420a-4d77-972a-e60c1d3e9f81",
+          "session_name": "Images_554_2026-08-23--00-12-10",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_561_2026-08-23--00-13-44/Images_561_2026-08-23--00-13-44.jpg",
+          "session_id": "eb308814-c4f7-47a4-8c02-f0c9efc57c8f",
+          "session_name": "Images_561_2026-08-23--00-13-44",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_313_2026-08-23--00-06-31/Images_313_2026-08-23--00-06-31.jpg",
+          "session_id": "9cb32c7f-158d-4370-9ff6-2c50faa546ef",
+          "session_name": "Images_313_2026-08-23--00-06-31",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_574_2026-08-23--00-13-55/Images_574_2026-08-23--00-13-55.jpg",
+          "session_id": "93cb5b33-c28f-4b29-8f09-04965a42accc",
+          "session_name": "Images_574_2026-08-23--00-13-55",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_591_2026-08-23--00-14-07/Images_591_2026-08-23--00-14-07.jpg",
+          "session_id": "8adf816a-651a-4d52-9759-8c5a471c35e2",
+          "session_name": "Images_591_2026-08-23--00-14-07",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_605_2026-08-23--00-14-17/Images_605_2026-08-23--00-14-17.jpg",
+          "session_id": "18b05da4-5e8b-44ed-a799-562a2191fc78",
+          "session_name": "Images_605_2026-08-23--00-14-17",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_606_2026-08-23--00-14-18/Images_606_2026-08-23--00-14-18.jpg",
+          "session_id": "e29a1d18-c151-4902-bc22-ef4bd0656ea5",
+          "session_name": "Images_606_2026-08-23--00-14-18",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_611_2026-08-23--00-14-21/Images_611_2026-08-23--00-14-21.jpg",
+          "session_id": "b7ee3fdb-0e70-41fa-9619-efb7ac63c195",
+          "session_name": "Images_611_2026-08-23--00-14-21",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_619_2026-08-23--00-14-27/Images_619_2026-08-23--00-14-27.jpg",
+          "session_id": "c3ae2529-ff6c-4cdc-a2a0-6626e956579f",
+          "session_name": "Images_619_2026-08-23--00-14-27",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_512_2026-08-23--00-10-44/Images_512_2026-08-23--00-10-44.jpg",
+          "session_id": "5e253063-e839-45a1-98fc-2f30ecc32539",
+          "session_name": "Images_512_2026-08-23--00-10-44",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_567_2026-08-23--00-13-49/Images_567_2026-08-23--00-13-49.jpg",
+          "session_id": "1501fb54-4452-4bc3-a331-d23e3bcb71b7",
+          "session_name": "Images_567_2026-08-23--00-13-49",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_486_2026-08-23--00-10-21/Images_486_2026-08-23--00-10-21.jpg",
+          "session_id": "a5faa652-cb6e-40de-b13f-2097fc664b07",
+          "session_name": "Images_486_2026-08-23--00-10-21",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_308_2026-08-23--00-06-28/Images_308_2026-08-23--00-06-28.jpg",
+          "session_id": "2a39d9e0-6138-4637-b126-c1d3b45433d8",
+          "session_name": "Images_308_2026-08-23--00-06-28",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_323_2026-08-23--00-06-36/Images_323_2026-08-23--00-06-36.jpg",
+          "session_id": "bef521b7-25d1-42bd-9e42-cf24d21b7fac",
+          "session_name": "Images_323_2026-08-23--00-06-36",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_337_2026-08-23--00-06-43/Images_337_2026-08-23--00-06-43.jpg",
+          "session_id": "4f9bf7db-2c3b-455d-95cf-323e9d7a10e6",
+          "session_name": "Images_337_2026-08-23--00-06-43",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_347_2026-08-23--00-06-48/Images_347_2026-08-23--00-06-48.jpg",
+          "session_id": "57c7c723-596f-4b21-92ce-c1c80d1ab5ed",
+          "session_name": "Images_347_2026-08-23--00-06-48",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_305_2026-08-23--00-06-26/Images_305_2026-08-23--00-06-26.jpg",
+          "session_id": "4f9e8159-16bf-4f24-9096-95240cd571dc",
+          "session_name": "Images_305_2026-08-23--00-06-26",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_366_2026-08-23--00-07-02/Images_366_2026-08-23--00-07-02.jpg",
+          "session_id": "55d614b2-d4ae-4ad5-aac1-c071f85ee963",
+          "session_name": "Images_366_2026-08-23--00-07-02",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_369_2026-08-23--00-07-04/Images_369_2026-08-23--00-07-04.jpg",
+          "session_id": "2ee07917-a018-4146-8b08-e64cd6e13866",
+          "session_name": "Images_369_2026-08-23--00-07-04",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_387_2026-08-23--00-07-23/Images_387_2026-08-23--00-07-23.jpg",
+          "session_id": "93e67ee5-358b-477f-80c1-7ae8c4eb1057",
+          "session_name": "Images_387_2026-08-23--00-07-23",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_406_2026-08-23--00-07-34/Images_406_2026-08-23--00-07-34.jpg",
+          "session_id": "d9b66743-0ab5-46ee-a332-10dbb9e8b4f6",
+          "session_name": "Images_406_2026-08-23--00-07-34",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_416_2026-08-23--00-08-43/Images_416_2026-08-23--00-08-43.jpg",
+          "session_id": "7b98ea94-6f06-4568-994d-f753e698ddf3",
+          "session_name": "Images_416_2026-08-23--00-08-43",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_437_2026-08-23--00-08-55/Images_437_2026-08-23--00-08-55.jpg",
+          "session_id": "45121645-0fd8-4cad-bd99-a1f2a144ea78",
+          "session_name": "Images_437_2026-08-23--00-08-55",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_439_2026-08-23--00-08-56/Images_439_2026-08-23--00-08-56.jpg",
+          "session_id": "6eb4c67b-c9c8-4041-8ead-34171f67b794",
+          "session_name": "Images_439_2026-08-23--00-08-56",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_446_2026-08-23--00-09-05/Images_446_2026-08-23--00-09-05.jpg",
+          "session_id": "259c30ad-4398-4eda-9316-daaf16d917b6",
+          "session_name": "Images_446_2026-08-23--00-09-05",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_459_2026-08-23--00-09-54/Images_459_2026-08-23--00-09-54.jpg",
+          "session_id": "f04972c2-afd5-4ef9-b4a0-aa7824fe1cb1",
+          "session_name": "Images_459_2026-08-23--00-09-54",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_481_2026-08-23--00-10-16/Images_481_2026-08-23--00-10-16.jpg",
+          "session_id": "ee6a5c68-2fe8-446e-ae86-dd2de1056828",
+          "session_name": "Images_481_2026-08-23--00-10-16",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_485_2026-08-23--00-10-20/Images_485_2026-08-23--00-10-20.jpg",
+          "session_id": "7e8f0f90-8472-402b-aec4-db3377fc39db",
+          "session_name": "Images_485_2026-08-23--00-10-20",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_494_2026-08-23--00-10-28/Images_494_2026-08-23--00-10-28.jpg",
+          "session_id": "1c78d031-b8a3-4c53-a238-83ef8cbb0c6e",
+          "session_name": "Images_494_2026-08-23--00-10-28",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_377_2026-08-23--00-07-16/Images_377_2026-08-23--00-07-16.jpg",
+          "session_id": "72eaf662-2ee2-4625-8b97-e43261625049",
+          "session_name": "Images_377_2026-08-23--00-07-16",
+          "dataset": "validation"
+        }
+      ],
+      "unique_image_count": 61
+    },
+    "Human_pred_vs_background_true": {
+      "predicted_class": 0,
+      "true_class": 1,
+      "predicted_class_name": "Human",
+      "true_class_name": "background",
+      "count": 68,
+      "images": [
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_108_2026-08-22--18-27-43/Images_108_2026-08-22--18-27-43.jpg",
+          "session_id": "4034e799-6191-4908-8b77-0709a4483889",
+          "session_name": "Images_108_2026-08-22--18-27-43",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_7_2026-08-22--18-26-53/Images_7_2026-08-22--18-26-53.jpg",
+          "session_id": "8f3c6aa7-e686-4e70-a297-24492d153473",
+          "session_name": "Images_7_2026-08-22--18-26-53",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_52_2026-08-22--18-27-09/Images_52_2026-08-22--18-27-09.jpg",
+          "session_id": "db431a66-61cc-44b6-bf38-a9fb07fd95f7",
+          "session_name": "Images_52_2026-08-22--18-27-09",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_4_2026-08-22--18-26-52/Images_4_2026-08-22--18-26-52.jpg",
+          "session_id": "64a3c2ee-96f9-4aa4-b837-b3c5b0a06761",
+          "session_name": "Images_4_2026-08-22--18-26-52",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_44_2026-08-22--18-27-07/Images_44_2026-08-22--18-27-07.jpg",
+          "session_id": "ff791b62-eac9-44cb-a481-e602c868229b",
+          "session_name": "Images_44_2026-08-22--18-27-07",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_92_2026-08-22--18-27-22/Images_92_2026-08-22--18-27-22.jpg",
+          "session_id": "d7fbe61e-3ebd-4721-8c1d-a7c0edb2bd2d",
+          "session_name": "Images_92_2026-08-22--18-27-22",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_35_2026-08-22--18-27-02/Images_35_2026-08-22--18-27-02.jpg",
+          "session_id": "cddb091e-05c9-49eb-af0d-7d6d92ace4d4",
+          "session_name": "Images_35_2026-08-22--18-27-02",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_29_2026-08-22--18-26-59/Images_29_2026-08-22--18-26-59.jpg",
+          "session_id": "71a9451f-cd50-4c56-a38b-d168a38a5543",
+          "session_name": "Images_29_2026-08-22--18-26-59",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_296_2026-08-22--18-28-52/Images_296_2026-08-22--18-28-52.jpg",
+          "session_id": "73cff01b-3a65-4d9b-832e-6395f602724f",
+          "session_name": "Images_296_2026-08-22--18-28-52",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_270_2026-08-22--18-28-44/Images_270_2026-08-22--18-28-44.jpg",
+          "session_id": "81e20a9b-329c-4ef6-aac9-896db7e3146a",
+          "session_name": "Images_270_2026-08-22--18-28-44",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_241_2026-08-22--18-28-34/Images_241_2026-08-22--18-28-34.jpg",
+          "session_id": "09ef78d1-0993-43b9-b137-bfbaab5a1727",
+          "session_name": "Images_241_2026-08-22--18-28-34",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_228_2026-08-22--18-28-31/Images_228_2026-08-22--18-28-31.jpg",
+          "session_id": "89cc5374-1b57-4d99-b9ed-4ae91096b979",
+          "session_name": "Images_228_2026-08-22--18-28-31",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_228_2026-08-22--18-28-31/Images_228_2026-08-22--18-28-31.jpg",
+          "session_id": "89cc5374-1b57-4d99-b9ed-4ae91096b979",
+          "session_name": "Images_228_2026-08-22--18-28-31",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_21_2026-08-22--18-26-58/Images_21_2026-08-22--18-26-58.jpg",
+          "session_id": "acf80d8e-c95e-4bfa-9261-cd8339d4f74e",
+          "session_name": "Images_21_2026-08-22--18-26-58",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_99_2026-08-22--18-27-25/Images_99_2026-08-22--18-27-25.jpg",
+          "session_id": "d3675f87-8282-410f-9e79-f816ab778507",
+          "session_name": "Images_99_2026-08-22--18-27-25",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_207_2026-08-22--18-28-25/Images_207_2026-08-22--18-28-25.jpg",
+          "session_id": "082edb71-5a62-447d-b24f-60457785cc34",
+          "session_name": "Images_207_2026-08-22--18-28-25",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_117_2026-08-22--18-27-46/Images_117_2026-08-22--18-27-46.jpg",
+          "session_id": "248c53c6-2402-441c-ae4e-bccbe5fda1ef",
+          "session_name": "Images_117_2026-08-22--18-27-46",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_119_2026-08-22--18-27-46/Images_119_2026-08-22--18-27-46.jpg",
+          "session_id": "2997860e-7226-45ff-a7de-aa92272ee640",
+          "session_name": "Images_119_2026-08-22--18-27-46",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_151_2026-08-22--18-27-57/Images_151_2026-08-22--18-27-57.jpg",
+          "session_id": "591e3790-1cd8-40fe-8b68-6c49a692123c",
+          "session_name": "Images_151_2026-08-22--18-27-57",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_219_2026-08-22--18-28-28/Images_219_2026-08-22--18-28-28.jpg",
+          "session_id": "2d91993e-9f1f-43e4-bf02-d522af3eeb05",
+          "session_name": "Images_219_2026-08-22--18-28-28",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_156_2026-08-22--18-27-59/Images_156_2026-08-22--18-27-59.jpg",
+          "session_id": "4be78b03-d0e6-4d27-a9ff-9fddc8fd1156",
+          "session_name": "Images_156_2026-08-22--18-27-59",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_164_2026-08-22--18-28-01/Images_164_2026-08-22--18-28-01.jpg",
+          "session_id": "a2f89eae-6f1c-4ba6-a5a8-be97b53ae34a",
+          "session_name": "Images_164_2026-08-22--18-28-01",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_153_2026-08-22--18-27-58/Images_153_2026-08-22--18-27-58.jpg",
+          "session_id": "422f4dd3-69e9-4fb8-ba3a-53613e840620",
+          "session_name": "Images_153_2026-08-22--18-27-58",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_182_2026-08-22--18-28-07/Images_182_2026-08-22--18-28-07.jpg",
+          "session_id": "c5f6e8d3-0b1d-42e5-83a5-bf39fbbb0a0d",
+          "session_name": "Images_182_2026-08-22--18-28-07",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_205_2026-08-22--18-28-24/Images_205_2026-08-22--18-28-24.jpg",
+          "session_id": "d9ff9903-324f-46ea-89c6-160d49b6f4c2",
+          "session_name": "Images_205_2026-08-22--18-28-24",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_184_2026-08-22--18-28-07/Images_184_2026-08-22--18-28-07.jpg",
+          "session_id": "4a527a28-a258-4a2e-a638-0a74a2b4be7c",
+          "session_name": "Images_184_2026-08-22--18-28-07",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_180_2026-08-22--18-28-06/Images_180_2026-08-22--18-28-06.jpg",
+          "session_id": "fa4688e7-994e-45bb-a000-7fc0b727a311",
+          "session_name": "Images_180_2026-08-22--18-28-06",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_171_2026-08-22--18-28-03/Images_171_2026-08-22--18-28-03.jpg",
+          "session_id": "89c6b559-0cd8-46b7-a4c4-b581f21d35c7",
+          "session_name": "Images_171_2026-08-22--18-28-03",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_539_2026-08-23--00-11-20/Images_539_2026-08-23--00-11-20.jpg",
+          "session_id": "eb701fbc-c54a-478c-8922-ade8390af5bd",
+          "session_name": "Images_539_2026-08-23--00-11-20",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_539_2026-08-23--00-11-20/Images_539_2026-08-23--00-11-20.jpg",
+          "session_id": "eb701fbc-c54a-478c-8922-ade8390af5bd",
+          "session_name": "Images_539_2026-08-23--00-11-20",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_539_2026-08-23--00-11-20/Images_539_2026-08-23--00-11-20.jpg",
+          "session_id": "eb701fbc-c54a-478c-8922-ade8390af5bd",
+          "session_name": "Images_539_2026-08-23--00-11-20",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_546_2026-08-23--00-11-32/Images_546_2026-08-23--00-11-32.jpg",
+          "session_id": "10b623e5-4ddf-4e98-99ef-10c6bf23b2d8",
+          "session_name": "Images_546_2026-08-23--00-11-32",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_546_2026-08-23--00-11-32/Images_546_2026-08-23--00-11-32.jpg",
+          "session_id": "10b623e5-4ddf-4e98-99ef-10c6bf23b2d8",
+          "session_name": "Images_546_2026-08-23--00-11-32",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_546_2026-08-23--00-11-32/Images_546_2026-08-23--00-11-32.jpg",
+          "session_id": "10b623e5-4ddf-4e98-99ef-10c6bf23b2d8",
+          "session_name": "Images_546_2026-08-23--00-11-32",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_554_2026-08-23--00-12-10/Images_554_2026-08-23--00-12-10.jpg",
+          "session_id": "652a02c2-420a-4d77-972a-e60c1d3e9f81",
+          "session_name": "Images_554_2026-08-23--00-12-10",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_554_2026-08-23--00-12-10/Images_554_2026-08-23--00-12-10.jpg",
+          "session_id": "652a02c2-420a-4d77-972a-e60c1d3e9f81",
+          "session_name": "Images_554_2026-08-23--00-12-10",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_554_2026-08-23--00-12-10/Images_554_2026-08-23--00-12-10.jpg",
+          "session_id": "652a02c2-420a-4d77-972a-e60c1d3e9f81",
+          "session_name": "Images_554_2026-08-23--00-12-10",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_554_2026-08-23--00-12-10/Images_554_2026-08-23--00-12-10.jpg",
+          "session_id": "652a02c2-420a-4d77-972a-e60c1d3e9f81",
+          "session_name": "Images_554_2026-08-23--00-12-10",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_313_2026-08-23--00-06-31/Images_313_2026-08-23--00-06-31.jpg",
+          "session_id": "9cb32c7f-158d-4370-9ff6-2c50faa546ef",
+          "session_name": "Images_313_2026-08-23--00-06-31",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_605_2026-08-23--00-14-17/Images_605_2026-08-23--00-14-17.jpg",
+          "session_id": "18b05da4-5e8b-44ed-a799-562a2191fc78",
+          "session_name": "Images_605_2026-08-23--00-14-17",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_606_2026-08-23--00-14-18/Images_606_2026-08-23--00-14-18.jpg",
+          "session_id": "e29a1d18-c151-4902-bc22-ef4bd0656ea5",
+          "session_name": "Images_606_2026-08-23--00-14-18",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_611_2026-08-23--00-14-21/Images_611_2026-08-23--00-14-21.jpg",
+          "session_id": "b7ee3fdb-0e70-41fa-9619-efb7ac63c195",
+          "session_name": "Images_611_2026-08-23--00-14-21",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_611_2026-08-23--00-14-21/Images_611_2026-08-23--00-14-21.jpg",
+          "session_id": "b7ee3fdb-0e70-41fa-9619-efb7ac63c195",
+          "session_name": "Images_611_2026-08-23--00-14-21",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_512_2026-08-23--00-10-44/Images_512_2026-08-23--00-10-44.jpg",
+          "session_id": "5e253063-e839-45a1-98fc-2f30ecc32539",
+          "session_name": "Images_512_2026-08-23--00-10-44",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_308_2026-08-23--00-06-28/Images_308_2026-08-23--00-06-28.jpg",
+          "session_id": "2a39d9e0-6138-4637-b126-c1d3b45433d8",
+          "session_name": "Images_308_2026-08-23--00-06-28",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_323_2026-08-23--00-06-36/Images_323_2026-08-23--00-06-36.jpg",
+          "session_id": "bef521b7-25d1-42bd-9e42-cf24d21b7fac",
+          "session_name": "Images_323_2026-08-23--00-06-36",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_337_2026-08-23--00-06-43/Images_337_2026-08-23--00-06-43.jpg",
+          "session_id": "4f9bf7db-2c3b-455d-95cf-323e9d7a10e6",
+          "session_name": "Images_337_2026-08-23--00-06-43",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_347_2026-08-23--00-06-48/Images_347_2026-08-23--00-06-48.jpg",
+          "session_id": "57c7c723-596f-4b21-92ce-c1c80d1ab5ed",
+          "session_name": "Images_347_2026-08-23--00-06-48",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_305_2026-08-23--00-06-26/Images_305_2026-08-23--00-06-26.jpg",
+          "session_id": "4f9e8159-16bf-4f24-9096-95240cd571dc",
+          "session_name": "Images_305_2026-08-23--00-06-26",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_366_2026-08-23--00-07-02/Images_366_2026-08-23--00-07-02.jpg",
+          "session_id": "55d614b2-d4ae-4ad5-aac1-c071f85ee963",
+          "session_name": "Images_366_2026-08-23--00-07-02",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_366_2026-08-23--00-07-02/Images_366_2026-08-23--00-07-02.jpg",
+          "session_id": "55d614b2-d4ae-4ad5-aac1-c071f85ee963",
+          "session_name": "Images_366_2026-08-23--00-07-02",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_366_2026-08-23--00-07-02/Images_366_2026-08-23--00-07-02.jpg",
+          "session_id": "55d614b2-d4ae-4ad5-aac1-c071f85ee963",
+          "session_name": "Images_366_2026-08-23--00-07-02",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_369_2026-08-23--00-07-04/Images_369_2026-08-23--00-07-04.jpg",
+          "session_id": "2ee07917-a018-4146-8b08-e64cd6e13866",
+          "session_name": "Images_369_2026-08-23--00-07-04",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_369_2026-08-23--00-07-04/Images_369_2026-08-23--00-07-04.jpg",
+          "session_id": "2ee07917-a018-4146-8b08-e64cd6e13866",
+          "session_name": "Images_369_2026-08-23--00-07-04",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_387_2026-08-23--00-07-23/Images_387_2026-08-23--00-07-23.jpg",
+          "session_id": "93e67ee5-358b-477f-80c1-7ae8c4eb1057",
+          "session_name": "Images_387_2026-08-23--00-07-23",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_387_2026-08-23--00-07-23/Images_387_2026-08-23--00-07-23.jpg",
+          "session_id": "93e67ee5-358b-477f-80c1-7ae8c4eb1057",
+          "session_name": "Images_387_2026-08-23--00-07-23",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_406_2026-08-23--00-07-34/Images_406_2026-08-23--00-07-34.jpg",
+          "session_id": "d9b66743-0ab5-46ee-a332-10dbb9e8b4f6",
+          "session_name": "Images_406_2026-08-23--00-07-34",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_406_2026-08-23--00-07-34/Images_406_2026-08-23--00-07-34.jpg",
+          "session_id": "d9b66743-0ab5-46ee-a332-10dbb9e8b4f6",
+          "session_name": "Images_406_2026-08-23--00-07-34",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_416_2026-08-23--00-08-43/Images_416_2026-08-23--00-08-43.jpg",
+          "session_id": "7b98ea94-6f06-4568-994d-f753e698ddf3",
+          "session_name": "Images_416_2026-08-23--00-08-43",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_437_2026-08-23--00-08-55/Images_437_2026-08-23--00-08-55.jpg",
+          "session_id": "45121645-0fd8-4cad-bd99-a1f2a144ea78",
+          "session_name": "Images_437_2026-08-23--00-08-55",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_437_2026-08-23--00-08-55/Images_437_2026-08-23--00-08-55.jpg",
+          "session_id": "45121645-0fd8-4cad-bd99-a1f2a144ea78",
+          "session_name": "Images_437_2026-08-23--00-08-55",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_439_2026-08-23--00-08-56/Images_439_2026-08-23--00-08-56.jpg",
+          "session_id": "6eb4c67b-c9c8-4041-8ead-34171f67b794",
+          "session_name": "Images_439_2026-08-23--00-08-56",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_439_2026-08-23--00-08-56/Images_439_2026-08-23--00-08-56.jpg",
+          "session_id": "6eb4c67b-c9c8-4041-8ead-34171f67b794",
+          "session_name": "Images_439_2026-08-23--00-08-56",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_481_2026-08-23--00-10-16/Images_481_2026-08-23--00-10-16.jpg",
+          "session_id": "ee6a5c68-2fe8-446e-ae86-dd2de1056828",
+          "session_name": "Images_481_2026-08-23--00-10-16",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_481_2026-08-23--00-10-16/Images_481_2026-08-23--00-10-16.jpg",
+          "session_id": "ee6a5c68-2fe8-446e-ae86-dd2de1056828",
+          "session_name": "Images_481_2026-08-23--00-10-16",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_494_2026-08-23--00-10-28/Images_494_2026-08-23--00-10-28.jpg",
+          "session_id": "1c78d031-b8a3-4c53-a238-83ef8cbb0c6e",
+          "session_name": "Images_494_2026-08-23--00-10-28",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_377_2026-08-23--00-07-16/Images_377_2026-08-23--00-07-16.jpg",
+          "session_id": "72eaf662-2ee2-4625-8b97-e43261625049",
+          "session_name": "Images_377_2026-08-23--00-07-16",
+          "dataset": "validation"
+        },
+        {
+          "image_path": "/tmp/jobs/c9303c39-9e51-11f1-9a9a-6d184d9650bf/database/sessions/Images_377_2026-08-23--00-07-16/Images_377_2026-08-23--00-07-16.jpg",
+          "session_id": "72eaf662-2ee2-4625-8b97-e43261625049",
+          "session_name": "Images_377_2026-08-23--00-07-16",
+          "dataset": "validation"
+        }
+      ],
+      "unique_image_count": 50
+    }
+  }
+}

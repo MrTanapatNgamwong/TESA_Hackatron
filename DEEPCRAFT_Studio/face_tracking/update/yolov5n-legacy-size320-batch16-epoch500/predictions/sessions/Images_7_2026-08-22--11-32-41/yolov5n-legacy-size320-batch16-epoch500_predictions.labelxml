@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Annotations>
+	<Annotation>
+		<Path>Images_7_2026-08-22--11-32-41.jpg</Path>
+		<Object>
+			<Name>Pill</Name>
+			<Confidence>0.7428</Confidence>
+			<Bndbox>
+				<X>0.6872857570648193</X>
+				<Y>0.08927804629007975</Y>
+				<Width>0.11466846466064454</Width>
+				<Height>0.14447835286458333</Height>
+			</Bndbox>
+		</Object>
+	</Annotation>
+</Annotations>

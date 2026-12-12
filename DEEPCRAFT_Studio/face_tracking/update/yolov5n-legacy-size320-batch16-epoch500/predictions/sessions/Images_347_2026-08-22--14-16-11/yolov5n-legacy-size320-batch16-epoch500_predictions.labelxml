@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Annotations>
+	<Annotation>
+		<Path>Images_347_2026-08-22--14-16-11.jpg</Path>
+		<Object>
+			<Name>Hand</Name>
+			<Confidence>0.783</Confidence>
+			<Bndbox>
+				<X>0.3325680136680603</X>
+				<Y>0.4512219746907552</Y>
+				<Width>0.17343342304229736</Width>
+				<Height>0.2934281667073568</Height>
+			</Bndbox>
+		</Object>
+	</Annotation>
+</Annotations>

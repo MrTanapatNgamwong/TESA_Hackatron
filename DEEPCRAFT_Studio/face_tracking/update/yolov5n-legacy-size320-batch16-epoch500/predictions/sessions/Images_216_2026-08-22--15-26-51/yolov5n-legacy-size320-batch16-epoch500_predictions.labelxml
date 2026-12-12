@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Annotations>
+	<Annotation>
+		<Path>Images_216_2026-08-22--15-26-51.jpg</Path>
+		<Object>
+			<Name>Mouth_Open</Name>
+			<Confidence>0.8933</Confidence>
+			<Bndbox>
+				<X>0.4440762996673584</X>
+				<Y>0.5888384501139323</Y>
+				<Width>0.30665102005004885</Width>
+				<Height>0.46148592631022134</Height>
+			</Bndbox>
+		</Object>
+	</Annotation>
+</Annotations>

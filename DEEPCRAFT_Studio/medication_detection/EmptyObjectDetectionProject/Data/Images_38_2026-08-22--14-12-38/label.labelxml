@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Annotations>
+  <Annotation>
+    <Object>
+      <Name>Hand</Name>
+      <Bndbox>
+        <X>0.3427586206896552</X>
+        <Y>0.1913409961685824</Y>
+        <Width>0.2110344827586207</Width>
+        <Height>0.24827586206896549</Height>
+      </Bndbox>
+    </Object>
+  </Annotation>
+</Annotations>

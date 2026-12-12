@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Annotations>
+  <Annotation>
+    <Object>
+      <Name>Mouth_Open</Name>
+      <Bndbox>
+        <X>0.5682758620689655</X>
+        <Y>0.4947892720306514</Y>
+        <Width>0.1710344827586207</Width>
+        <Height>0.3218390804597701</Height>
+      </Bndbox>
+    </Object>
+  </Annotation>
+</Annotations>

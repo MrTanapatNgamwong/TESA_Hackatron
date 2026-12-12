@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ImagimobStudio version="0.9">
+  <Timeline id="7aeeb94d-02e8-4470-a362-748611e91dcf">
+    <Tracks>
+      <Track name="Images_527_2026-08-23--00-11-03" type="imagejpg">
+        <PayloadFile>Images_527_2026-08-23--00-11-03.jpg</PayloadFile>
+      </Track>
+      <Track name="label" type="labelxml">
+        <PayloadFile>label.labelxml</PayloadFile>
+      </Track>
+    </Tracks>
+  </Timeline>
+</ImagimobStudio>
